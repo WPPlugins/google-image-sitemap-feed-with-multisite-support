@@ -9,10 +9,9 @@ Tags: Google Image Sitemap, sitemap, sitemap-image.xml, images, IndexNow
 Requires at least: 5.0
 
 Tested up to: 7.2
-
 Requires PHP: 7.4
 
-Stable tag: 3.0.0
+Stable tag: 3.0.1
 
 License: GPLv3
 
@@ -44,7 +43,7 @@ Genera al vuelo el archivo sitemap-image.xml, un mapa de sitio de imágenes para
 
 ### Soporte técnico
 
-**Art Project Group** te ofrece [**soporte técnico**](https://artprojectgroup.es/tienda/ticket-de-soporte) de pago para configurar o instalar **APG Google Image Sitemap Feed**.
+**Art Project Group** te ofrece [**soporte técnico**](https://artprojectgroup.es/tienda/soporte-tecnico) de pago para configurar o instalar **APG Google Image Sitemap Feed**.
 
 ### Origen
 
@@ -61,6 +60,10 @@ Se han descrito errores al usarlo junto a la última versión de **Google XML Si
 ### Más información
 
 En nuestra web encontrarás más sobre [**APG Google Image Sitemap Feed**](https://artprojectgroup.es/plugins-para-wordpress/apg-google-image-sitemap-feed).
+
+Tienes la [documentación completa](https://artprojectgroup.es/documentacion/apg-google-image-sitemap-feed), con todo lo que hace explicado uno a uno.
+
+Y puedes probarlo ya en la [demo](https://demos.artprojectgroup.es/google-image-sitemap-feed-with-multisite-support/): un WordPress completo que se abre en tu propio navegador, con el plugin ya instalado y configurado.
 
 ### Comentarios
 
@@ -119,7 +122,7 @@ Sí, con **Google XML Sitemaps**. Ese plugin reclama todos los tipos de sitemap 
 
 ### ¿Dónde consigo soporte?
 
-**Art Project Group** ofrece un servicio de [**soporte técnico**](https://artprojectgroup.es/tienda/ticket-de-soporte) de pago para configurar o instalar **APG Google Image Sitemap Feed**.
+**Art Project Group** ofrece un servicio de [**soporte técnico**](https://artprojectgroup.es/tienda/soporte-tecnico) de pago para configurar o instalar **APG Google Image Sitemap Feed**.
 
 *Art Project Group no presta ningún tipo de soporte técnico gratuito.*
 
@@ -128,6 +131,10 @@ Sí, con **Google XML Sitemaps**. Ese plugin reclama todos los tipos de sitemap 
 1. Aspecto de sitemap-image.xml.
 
 ## Changelog
+
+### 3.0.1
+
+- Los enlaces a la web, a la donación y al soporte se abren en el idioma de quien mira la pantalla.
 
 ### 3.0.0
 
@@ -258,7 +265,7 @@ Sí, con **Google XML Sitemaps**. Ese plugin reclama todos los tipos de sitemap 
 
 ## Soporte técnico
 
-**APG Google Image Sitemap Feed** es gratuito, y **Art Project Group** solo presta [**soporte técnico**](https://artprojectgroup.es/tienda/ticket-de-soporte) de pago. Art Project Group no presta ningún tipo de soporte técnico gratuito.
+**APG Google Image Sitemap Feed** es gratuito, y **Art Project Group** solo presta [**soporte técnico**](https://artprojectgroup.es/tienda/soporte-tecnico) de pago. Art Project Group no presta ningún tipo de soporte técnico gratuito.
 
 ## ¿Por qué hay dos readmes?
 
